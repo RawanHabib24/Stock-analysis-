@@ -11,6 +11,7 @@ Choose a company, understand its financial health, and see how it compares with 
 | Page | Question it answers |
 |---|---|
 | Overview | How is the company performing financially? |
+![Overview page](ScreenShots/Screenshot 2026-12-08 135708.png)
 | Profit & Loss | Is the company growing profitably? |
 | Balance Sheet | What does it own, and how is it funded? |
 | Liquidity & Leverage | Can it meet its obligations? |
