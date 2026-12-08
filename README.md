@@ -36,7 +36,7 @@ Financial statements from [StockAnalysis.com](https://stockanalysis.com). Amount
 
 ## ScreenShots
 ![Overview page] 
-ScreenShots/Screenshot 2026-12-08 135708.png
+(https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png)
 
 
 
