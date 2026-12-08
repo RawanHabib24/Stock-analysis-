@@ -36,10 +36,10 @@ Financial statements from [StockAnalysis.com](https://stockanalysis.com). Amount
 
 ## ScreenShots
 ![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png?raw=true)
-![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png?raw=true)
-![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png?raw=true)
-![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png?raw=true)
-![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png?raw=true)
+![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135726.png)
+![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135820.png)
+![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135838.png)
+![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135856.png)
 ![image alt](https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135920.png)
 ## Author
 
