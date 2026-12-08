@@ -35,7 +35,7 @@ Choose a company, understand its financial health, and see how it compares with 
 Financial statements from [StockAnalysis.com](https://stockanalysis.com). Amounts are in EGP.
 
 ## ScreenShots
-![Overview page] 
+![image alt] 
 (https://github.com/RawanHabib24/Stock-analysis-/blob/main/ScreenShots/Screenshot%202026-12-08%20135708.png)
 
 
